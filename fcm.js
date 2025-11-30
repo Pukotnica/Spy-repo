@@ -1,0 +1,1 @@
+const admin=require("firebase-admin");const config=require("./config");admin.initializeApp({credential:admin.credential.cert(require(config.fcmServiceAccount))});async function sendAlert(t,b){try{await admin.messaging().sendMulticast({tokens:config.userDeviceTokens,notification:{title:t,body:b}});}catch(e){}}module.exports={sendAlert};

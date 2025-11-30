@@ -1,0 +1,1 @@
+const cron=require("node-cron");const {checkPrice}=require("./priceWatcher");const {checkNews}=require("./newsWatcher");setInterval(checkPrice,30000);cron.schedule("*/2 * * * *",checkNews);console.log("Backend running");

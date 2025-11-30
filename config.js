@@ -1,0 +1,1 @@
+module.exports={alphaVantageKey:"YOUR_ALPHA_VANTAGE_KEY",newsApiKey:"YOUR_NEWSAPI_KEY",fcmServiceAccount:"./serviceAccountKey.json",userDeviceTokens:["DEVICE_FCM_TOKEN"],priceDropThresholdPct:1.0,pollIntervalSeconds:30};
